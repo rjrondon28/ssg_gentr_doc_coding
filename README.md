@@ -115,10 +115,8 @@ Con esta key usas los modelos que empiezan por `aistudio/` (por ejemplo `aistudi
 Abre una terminal (en Windows: **PowerShell** o **Terminal**; en Mac/Linux: **Terminal**) y ejecuta:
 
 ```bash
-npm install -g github:TU-USUARIO/sdd-hackathon-forge
+npm install -g github:rjrondon28/sdd-hackathon-forge
 ```
-
-> Reemplaza `TU-USUARIO/sdd-hackathon-forge` por la ruta real del repositorio en GitHub.
 
 Eso es todo. El CLI no tiene dependencias, así que la instalación tarda unos segundos. Comprueba que funcionó:
 
@@ -139,7 +137,7 @@ sdd-forge --version
 sdd-forge config
 ```
 
-Te preguntará el modelo por defecto y tus keys. Se guardan en tu equipo en `~/.sdd-forge/config.json` (en Windows: `C:\Users\TU-USUARIO\.sdd-forge\config.json`).
+Te preguntará el modelo por defecto y tus keys. Se guardan en tu equipo en `~/.sdd-forge/config.json` (en Windows: `C:\Users\<tu-usuario-de-windows>\.sdd-forge\config.json`).
 
 > Si te saltas este paso no pasa nada: la primera vez que ejecutes `sdd-forge` te pedirá la key y te ofrecerá guardarla.
 
@@ -295,7 +293,7 @@ Netlify corta cada función a los ~60 s. Por eso la web genera el kit **en 5 pet
 ## 🛠️ Desarrollo local del proyecto
 
 ```bash
-git clone https://github.com/TU-USUARIO/sdd-hackathon-forge.git
+git clone https://github.com/rjrondon28/sdd-hackathon-forge.git
 cd sdd-hackathon-forge
 npm install
 ```
