@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "installedAt": "2026-11-26T03:15:29.572Z",
+  "files": {
+    "C:\\Projects\\SDD_Gentr_Doc_Codng\\.claude\\settings.json": {
+      "plugins": [
+        "ruflo-mods@ruflo",
+        "ruflo-swarm@ruflo",
+        "ruflo-console@ruflo"
+      ],
+      "marketplace": true,
+      "env": true,
+      "claudeInstalled": [
+        "ruflo-mods@ruflo",
+        "ruflo-console@ruflo"
+      ]
+    }
+  }
+}

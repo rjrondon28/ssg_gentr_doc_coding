@@ -1,0 +1,16 @@
+# Next.js / Node
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.netlify/
+# dist/cli.mjs SÍ se versiona: permite instalar el CLI desde GitHub sin compilar.
+
+# Ruflo local secrets and runtime data
+.env
+.env.local
+.env.*.local
+.claude-flow/data/
+.claude-flow/logs/
+.claude-flow/sessions/

@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply bg-ide-bg text-ide-text antialiased;
+}
+
+::selection {
+  background: rgba(124, 156, 255, 0.35);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2b3341 transparent;
+}
+
+@layer components {
+  .ide-input {
+    @apply w-full rounded-md border border-ide-border bg-ide-bg px-3 py-2 text-sm text-ide-text placeholder:text-ide-muted/70 outline-none transition focus:border-ide-accent focus:ring-1 focus:ring-ide-accent;
+  }
+  .ide-label {
+    @apply mb-1.5 block text-xs font-medium uppercase tracking-wider text-ide-muted;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply btn bg-ide-accent text-ide-bg hover:bg-ide-accent/90;
+  }
+  .btn-ghost {
+    @apply btn border border-ide-border bg-ide-raised text-ide-text hover:border-ide-accent/60 hover:bg-ide-raised/70;
+  }
+  .panel {
+    @apply rounded-xl border border-ide-border bg-ide-panel;
+  }
+  .chip {
+    @apply rounded-full border border-ide-border bg-ide-raised px-2.5 py-1 text-xs text-ide-muted transition hover:border-ide-accent/60 hover:text-ide-text;
+  }
+}

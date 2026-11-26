@@ -1,0 +1,5 @@
+# LF en todo el repo: el shebang de dist/cli.mjs debe ser "#!/usr/bin/env node" sin \r para funcionar en macOS/Linux.
+* text=auto eol=lf
+*.db binary
+*.png binary
+*.ico binary
